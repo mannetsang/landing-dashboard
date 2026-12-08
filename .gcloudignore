@@ -1,0 +1,14 @@
+# Files NOT uploaded by 'gcloud run deploy --source .'
+.gcloudignore
+node_modules/
+screens/
+test/
+*.zip
+*.log
+*APP_PASSWORD*
+*password*.txt
+.env
+.env.*
+*.json.key
+*-key.json
+.git/

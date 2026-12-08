@@ -1,0 +1,22 @@
+{
+  "_comment": "Landing pages tracked by the dashboard. To add a page, append an object: key (unique, a-z0-9_), label, path (as on the site). Optional 'merchant' rules decide which Merchant Center products belong to the page: scrapeLinks (read /products/ links from the live page HTML), customLabel0 (list), offerIds (list), linkContains (list of substrings of the product link).",
+  "siteOrigin": "https://www.superhairpieces.com",
+  "pages": [
+    { "key": "men_bestsellers", "label": "Men bestsellers", "path": "/men-bestsellers/",
+      "merchant": { "customLabel0": ["bestseller-men-usa"], "scrapeLinks": true } },
+    { "key": "women_bestsellers", "label": "Women bestsellers", "path": "/women-bestsellers/",
+      "merchant": { "customLabel0": ["bestseller-women-usa"], "scrapeLinks": true } },
+    { "key": "hairpiece_quiz", "label": "Hairpiece quiz", "path": "/hairpiece-quiz/",
+      "merchant": { "scrapeLinks": true } },
+    { "key": "consultation", "label": "Online hair consultation", "path": "/products/online-professional-hair-consultation-service-for-hair-pieces.html",
+      "merchant": { "linkContains": ["consultation"] } },
+    { "key": "eu_wigs", "label": "EU wigs", "path": "/eu-wigs/",
+      "merchant": { "scrapeLinks": true, "offerIds": ["euspire", "euscend", "euvara", "eumet", "eulisse"] } },
+    { "key": "kosher_wigs", "label": "Jewish / sheitel / kosher wigs", "path": "/jewish-wig-sheitel-wig-kosher-wigs",
+      "merchant": { "scrapeLinks": true, "offerIds": ["sarah", "esther"] } },
+    { "key": "low_density_toppers", "label": "Low density toppers", "path": "/low-density-toppers",
+      "merchant": { "scrapeLinks": true, "offerIds": ["p45", "fh14", "ez3512", "q5612lp", "ez3506", "lp46", "q5616lp"] } },
+    { "key": "jane_collection", "label": "Jane collection", "path": "/jane-collection/",
+      "merchant": { "scrapeLinks": true, "offerIds": ["jane10", "janeeu10", "jane20"] } }
+  ]
+}

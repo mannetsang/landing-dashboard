@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Superhairpieces · Landing page dashboard</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/styles.css">
+<meta name="robots" content="noindex,nofollow">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="mock" class="mock-banner" hidden>Local test mode: numbers come from mocked API responses, not from Google.</div>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#/overview"><img src="/assets/logo.svg" alt=""><span><b>SUPERHAIRPIECES</b><small>Landing page dashboard</small></span></a>
+    <div class="controls">
+      <label class="sr-only" for="range">Date range</label>
+      <select id="range">
+        <option value="28d">Last 28 days</option>
+        <option value="90d" selected>Last 90 days</option>
+        <option value="12m">Last 12 months</option>
+        <option value="custom">Custom…</option>
+      </select>
+      <span class="custom-range" id="customRange">
+        <label class="sr-only" for="start">Start date</label><input type="date" id="start">
+        <span aria-hidden="true">–</span>
+        <label class="sr-only" for="end">End date</label><input type="date" id="end">
+        <button class="btn" id="applyCustom" type="button">Apply</button>
+      </span>
+      <button class="btn primary" id="refresh" type="button"><span class="spin" aria-hidden="true"></span>Refresh now</button>
+      <form method="post" action="/logout"><button class="btn" type="submit">Sign out</button></form>
+    </div>
+    <div class="updated" id="updated" aria-live="polite"></div>
+  </div>
+  <nav class="tabs" aria-label="Views">
+    <a href="#/overview" data-tab="overview">Overview</a>
+    <a href="#/page" data-tab="page">Per page</a>
+    <a href="#/merchant" data-tab="merchant">Merchant Center</a>
+    <a href="#/scorecard" data-tab="scorecard">Scorecard</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1"><div class="loading-state">Loading…</div></main>
+<footer>Data: Google Search Console, Google Analytics 4 (Data API) and Google Merchant Center, read live with the dashboard's service account. Every page load and “Refresh now” fetch fresh data (no caching). Times shown in Toronto time (America/Toronto).</footer>
+<script src="/vendor/chart.umd.min.js"></script>
+<script src="/tips.js"></script>
+<script src="/channels.js"></script>
+<script src="/insights.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

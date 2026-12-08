@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign in · Superhairpieces Landing Pages</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/styles.css">
+<meta name="robots" content="noindex,nofollow">
+</head>
+<body class="login-body">
+<main class="login-card" aria-labelledby="t">
+  <div class="brand"><img src="/assets/logo.svg" alt=""><span><b>SUPERHAIRPIECES</b><small>Landing page dashboard</small></span></div>
+  <h1 id="t" style="font-size:19px;margin:0 0 6px">Sign in</h1>
+  <p class="sub">Search Console, Analytics and Merchant Center data for our 8 landing pages.</p>
+  <div id="msg" role="alert" aria-live="assertive"></div>
+  <form method="post" action="/login">
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required autofocus>
+    <button class="btn primary" type="submit">Sign in</button>
+  </form>
+  <p class="login-foot">Private dashboard · data refreshes when you sign in</p>
+</main>
+<script src="/assets/login.js"></script>
+</body>
+</html>
